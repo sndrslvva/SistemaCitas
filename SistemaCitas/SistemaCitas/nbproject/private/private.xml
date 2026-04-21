@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/util/Conexion.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/login.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/registroMedico.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/servlet/RegistroMedicoServlet.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/css/estilos.css</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/crearCita.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/index.html</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/medico.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/paciente.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/registro.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/verCitas.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/dao/CitaDAO.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/dao/NotificacionDAO.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/dao/UsuarioDAO.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/modelo/Cita.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/modelo/Usuario.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/servlet/CrearCitaServlet.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/servlet/LoginServlet.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/servlet/RegistroServlet.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/modelo/Horario.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/dao/HorarioDAO.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/horariosMedico.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/servlet/GuardarHorarioServlet.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/servlet/AceptarCitaServlet.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/servlet/RechazarCitaServlet.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/agregarNota.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/servlet/GuardarNotaServlet.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/historialMedico.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/modelo/Notificacion.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/servlet/ReprogramarCitaServlet.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/notificaciones.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/historial.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/web/reprogramarCita.jsp</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/servlet/CancelarCitaPacienteServlet.java</file>
+            <file>file:/C:/Users/sandr/Desktop/SistemaCitas/SistemaCitas/src/java/servlet/LogoutServlet.java</file>
+        </group>
+    </open-files>
+</project-private>
